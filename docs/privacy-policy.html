@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TimeBlock OS</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .nav {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .nav a {
+            margin-right: 20px;
+        }
+        .updated {
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last Updated: January 2025</p>
+
+    <h2>Overview</h2>
+    <p>TimeBlock OS is a personal productivity tool that connects to your Notion workspace to help manage time blocks and tasks. This privacy policy explains how we collect, use, and protect your data.</p>
+
+    <h2>What Data We Collect</h2>
+    <ul>
+        <li><strong>Notion Access Token:</strong> Used to read and write to your Notion databases on your behalf</li>
+        <li><strong>Database IDs:</strong> The identifiers of your 4 TimeBlock OS databases (Themes, Time Blocks, ThemeBlockAssignments, Tasks)</li>
+        <li><strong>Workspace ID:</strong> Your Notion workspace identifier</li>
+        <li><strong>Usage Data:</strong> Basic information about how you use the service</li>
+    </ul>
+
+    <h2>How We Use Your Data</h2>
+    <p>We use your data solely to provide the TimeBlock OS service:</p>
+    <ul>
+        <li>To create and manage themes, time blocks, and tasks in your Notion workspace</li>
+        <li>To generate task suggestions using AI (running locally via Ollama or through OpenAI)</li>
+        <li>To maintain your session and preferences</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <ul>
+        <li><strong>Development/MVP:</strong> Data is stored in-memory only and lost on server restart</li>
+        <li><strong>Production (future):</strong> Data will be encrypted and stored securely</li>
+        <li><strong>Your Notion Data:</strong> All your actual content (tasks, themes, etc.) remains in your Notion workspace - we only store the connection credentials</li>
+    </ul>
+
+    <h2>Data Security</h2>
+    <ul>
+        <li>Access tokens are used only for authorized Notion API calls</li>
+        <li>All communication with Notion uses HTTPS encryption</li>
+        <li>We never share your data with third parties except as necessary to provide the service</li>
+        <li>We do not sell your data</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>TimeBlock OS integrates with:</p>
+    <ul>
+        <li><strong>Notion:</strong> Your data is subject to <a href="https://www.notion.so/Privacy-Policy-3468d120cf614d4c9014c09f6adc9091" target="_blank">Notion's Privacy Policy</a></li>
+        <li><strong>OpenAI (optional):</strong> If using OpenAI for task generation, data is subject to <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a></li>
+        <li><strong>Ollama (default):</strong> Runs locally on your machine - no data leaves your computer</li>
+    </ul>
+
+    <h2>Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+        <li>Access your data at any time</li>
+        <li>Request deletion of your data</li>
+        <li>Revoke access through Notion's integration settings</li>
+        <li>Export your data from Notion at any time</li>
+    </ul>
+
+    <h2>Data Retention</h2>
+    <p>We retain your authentication credentials only as long as you use the service. When you disconnect your Notion workspace or delete your account, we immediately delete all associated data.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>TimeBlock OS is not intended for children under 13. We do not knowingly collect data from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. We will notify users of any material changes by updating the "Last Updated" date and, for significant changes, through the app or email.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy or to exercise your privacy rights, please contact us through our <a href="https://github.com/yourusername/timeblock-os/issues">GitHub Issues</a>.</p>
+
+    <footer style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #ddd; color: #666; font-size: 0.9em;">
+        <p><a href="index.html">Back to Home</a></p>
+        <p>&copy; 2025 TimeBlock OS</p>
+    </footer>
+</body>
+</html>
